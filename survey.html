@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Find Your Puppy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header class="navbar">
+  <h1 class="logo">Pawfect Match</h1>
+
+  <div class="dropdown">
+    <button class="dropbtn">Menu</button>
+
+    <div class="dropdown-content">
+      <a href="index.html">Home</a>
+      <a href="survey.html">Take Survey</a>
+      <a href="matches.html">My Match</a>
+    </div>
+  </div>
+</header>
+<body>
+
+<h1 id = surveytitle>Take Our Survey</h1>
+
+<div class="container1">
+
+    <h2>Energy Level: <span id="energyValue">50</span></h2>
+    <div class="slider-container">
+        <span>0%</span>
+        <input id="Energy" type="range" min="0" max="100" value="50" class="paw-slider">
+        <span>100%</span>
+    </div>
+
+    <h2>Noise Level: <span id="noiseValue">50</span></h2>
+    <div class="slider-container">
+        <span>0%</span>
+        <input id="Noise" type="range" min="0" max="100" value="50" class="paw-slider">
+        <span>100%</span>
+    </div>
+
+    <h2>Size: <span id="sizeValue">50</span></h2>
+    <div class="slider-container">
+        <span>0%</span>
+        <input id="Size" type="range" min="0" max="100" value="50" class="paw-slider">
+        <span>100%</span>
+    </div>
+
+    <h2>Budget: <span id="budgetValue">50</span></h2>
+    <div class="slider-container">
+        <span>0%</span>
+        <input id="Budget" type="range" min="0" max="100" value="50" class="paw-slider">
+        <span>100%</span>
+    </div>
+
+</div>
+
+<button id="findDogBtn" class="survey-btn">
+    Find My Puppy!
+</button>
+
+<script src="survey_Java.js"></script>
+
+</body>
+</html>
